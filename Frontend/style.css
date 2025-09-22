@@ -1,0 +1,179 @@
+/* ===== Reset & Base Styling ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: #0f0f0f;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* ===== Header ===== */
+header {
+  background-color: #111;
+  padding: 16px;
+  text-align: center;
+  border-bottom: 1px solid #333;
+}
+
+header h1 {
+  font-size: 28px;
+  color: #00ffe1;
+}
+
+.tagline {
+  font-size: 14px;
+  color: #aaa;
+  margin-top: 4px;
+}
+
+/* ===== Chat Container ===== */
+.chat-container {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  background-color: #1a1a1a;
+}
+
+.chat-message {
+  max-width: 70%;
+  margin-bottom: 10px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  opacity: 1;
+  transition: opacity 0.3s ease;
+  word-wrap: break-word;
+  line-height: 1.5;
+}
+
+/* User message style */
+.chat-message.user {
+  background-color: #0055ff;
+  color: white;
+  align-self: flex-end;
+  margin-left: auto;
+}
+
+/* Bot message style */
+.chat-message.bot {
+  background-color: #2e2e2e;
+  color: #f5f5f5;
+  align-self: flex-start;
+  margin-right: auto;
+  white-space: pre-wrap; /* ✅ preserves line breaks & spacing */
+  word-break: break-word;
+  padding: 12px 16px; /* thoda aur padding */
+  font-size: 15px;
+  line-height: 1.6; /* readability improve */
+}
+
+.chat-message pre {
+  background-color: #1a1a1a;
+  padding: 8px;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-family: monospace;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+
+
+/* ===== Typing Indicator (3 dots) ===== */
+.typing-indicator {
+  display: none;
+  align-items: center;
+  margin: 10px 0;
+  gap: 4px;
+}
+
+.typing-indicator span {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background-color: #aaa;
+  border-radius: 50%;
+  animation: blink 1.4s infinite ease-in-out both;
+}
+
+.typing-indicator span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.typing-indicator span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes blink {
+  0%, 80%, 100% {
+    transform: scale(0);
+    opacity: 0.3;
+  }
+  40% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* ===== Input Area ===== */
+.input-container {
+  display: flex;
+  align-items: flex-end;
+  padding: 12px;
+  background-color: #111;
+  border-top: 1px solid #333;
+  gap: 8px;
+  color: white;
+}
+
+.input-container textarea {
+  flex: 1;
+  min-height: 40px;
+  max-height: 120px;
+  resize: none;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background-color: #1f1f1f;
+  color: #fff;
+  font-size: 15px;
+  line-height: 1.4;
+  outline: none;
+  overflow-y: hidden;
+}
+
+.input-container button {
+  padding: 10px;
+  font-size: 18px;
+  border: none;
+  border-radius: 50%;
+  background-color: #333;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.input-container button:hover {
+  background-color: #555;
+}
+
+
+
+.chat-container {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px; /* message spacing improve */
+}
+
+.chat-message + .chat-message {
+  margin-top: 6px;
+}

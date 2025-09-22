@@ -1,0 +1,27 @@
+{
+  "name": "personal-ai-assistant",
+  "version": "1.0.0",
+  "description": "A personal AI assistant powered by Gemini API",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon Backend/index.js"
+  },
+  "keywords": [
+    "AI",
+    "Assistant",
+    "Gemini",
+    "Express",
+    "JavaScript"
+  ],
+  "author": "Lakshya Shukla",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

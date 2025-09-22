@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JARVIS - Your Personal Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>JARVIS</h1>
+    <p class="tagline">Your Personal AI Assistant</p>
+  </header>
+
+  <main id="chat-container" class="chat-container">
+    <!-- Messages will appear here -->
+  </main>
+
+  <div id="typing-indicator" class="typing-indicator">
+    <span></span><span></span><span></span>
+  </div>
+
+  <div class="input-container">
+    <textarea 
+      id="user-input" 
+      rows="1" 
+      placeholder="Say or type something..." 
+      oninput="adjustInputHeight(this)"></textarea>
+    <button id="send-btn" title="Send Message">📩</button>
+    <button id="voice-btn" title="Use Voice Input">🎤</button>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
